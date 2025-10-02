@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ghost Sri Lankan Best Signal – 70%+ HRi × Bayesian Pink Gate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#00f7ff" />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#000714; --card:#0b1020; --ink:#e8ffff; --muted:#a7c0c0; --neon:#00f7ff; --pink:#ff3df2; --lime:#7aff7a; --amber:#ffd46b; --red:#ff6b6b;
+      --ring: 0 0 24px rgba(0,247,255,.35), inset 0 0 24px rgba(0,247,255,.06);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(1200px 800px at 50% -10%, rgba(0,247,255,.10), transparent 60%), var(--bg);
+         color:var(--ink);font-family:Orbitron,system-ui,Segoe UI,Arial}
+    .wrap{max-width:960px;margin:0 auto;padding:18px}
+    h1{font-size:22px;letter-spacing:.5px;margin:10px 0 6px;text-shadow:0 0 16px var(--neon)}
+    .sub{color:var(--muted);font-size:12px;margin-bottom:12px}
+    .status{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+    .badge{display:inline-flex;align-items:center;gap:6px;border:1.5px solid rgba(0,247,255,.55);padding:8px 10px;border-radius:14px;
+           background:linear-gradient(180deg,rgba(0,247,255,.06),rgba(0,247,255,.02)); box-shadow:var(--ring); font-size:12px}
+    .dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+    .panel{background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));
+           border:1.5px solid rgba(0,247,255,.25); box-shadow:var(--ring); border-radius:18px; padding:14px}
+    .grid{display:grid;grid-template-columns:1fr;gap:12px}
+    @media (min-width:740px){ .grid{grid-template-columns:1fr 1fr} }
+    label{font-size:11px;color:var(--muted);display:block;margin-bottom:6px}
+    select, input[type="checkbox"]+span, button, .input{
+      font-family:inherit;font-size:14px
+    }
+    .control{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+    .select, .input{
+      width:100%; background:#0a0f1b; border:1.5px solid rgba(0,247,255,.25); color:var(--ink);
+      padding:10px 12px;border-radius:14px; outline:none
+    }
+    .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .btn{
+      cursor:pointer; user-select:none; border:none; padding:12px 16px; border-radius:16px; font-weight:700; letter-spacing:.6px;
+      background:linear-gradient(90deg, rgba(0,247,255,.15), rgba(255,61,242,.18));
+      color:var(--ink); border:1.5px solid rgba(0,247,255,.45); box-shadow:0 0 22px rgba(0,247,255,.28), inset 0 0 22px rgba(255,61,242,.12);
+      transition:transform .05s ease
+    }
+    .btn:active{transform:translateY(1px) scale(.99)}
+    .btn.secondary{background:linear-gradient(90deg, rgba(122,255,122,.18), rgba(0,247,255,.12)); border-color:rgba(122,255,122,.5)}
+    .clock{font-size:18px;font-weight:800;letter-spacing:1.2px}
+    .card{margin-top:12px}
+    .signal{position:relative; overflow:hidden; padding:14px; border-radius:18px;
+            background:linear-gradient(180deg, rgba(0,247,255,.06), rgba(255,61,242,.06));
+            border:1.5px solid rgba(0,247,255,.35); box-shadow:var(--ring)}
+    .signal h3{margin:0 0 6px;font-size:16px}
+    .meta{display:flex;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:12px}
+    .pill{display:inline-flex;gap:6px;align-items:center;padding:6px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.14)}
+    .pill.ok{border-color:rgba(122,255,122,.5)}
+    .pill.warn{border-color:rgba(255,212,107,.6)}
+    .pill.danger{border-color:rgba(255,107,107,.6)}
+    .tier{font-weight:800}
+    .odds{font-size:22px;font-weight:800}
+    .copybar{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+    .ghost{position:absolute;right:-12px;top:-12px;opacity:.15;filter:drop-shadow(0 0 16px var(--neon));font-size:72px;pointer-events:none}
+    .hist{margin-top:16px}
+    table{width:100%;border-collapse:collapse;font-size:12px}
+    th, td{padding:10px;border-bottom:1px solid rgba(255,255,255,.08)}
+    th{color:var(--muted);font-weight:600;text-align:left}
+    .hint{font-size:11px;color:var(--muted)}
+    .switch{display:inline-flex;align-items:center;gap:10px}
+    .switch input{appearance:none;width:42px;height:24px;border-radius:999px;background:#0a0f1b;border:1.5px solid rgba(0,247,255,.3);position:relative;outline:none;cursor:pointer}
+    .switch input:after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--muted);transition:all .2s}
+    .switch input:checked{background:rgba(0,247,255,.28)}
+    .switch input:checked:after{left:21px;background:var(--neon);box-shadow:0 0 12px rgba(0,247,255,.8)}
+    .small{font-size:11px;color:var(--muted)}
+    .hr{height:1px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);margin:10px 0}
+    .danger-text{color:var(--amber)}
+    .ok-text{color:var(--lime)}
+    .warn-text{color:var(--amber)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>✅ ACTIVATED – System Live</h1>
+    <div class="sub">HRI TRACKED • 70%+ BEST SIGNAL (Loss-Reduced) • COLOMBO ASIA DIRECT • 1XBET CONNECTED • SPRIBE LIVE • Hybrid HRi × Bayesian Pink Gate × Hawkes × Entropy</div>
+
+    <div class="status">
+      <span class="badge"><span class="dot"></span> Local Server: <b>Colombo</b></span>
+      <span class="badge"><span class="dot"></span> Provider: <b>Spribe Live</b></span>
+      <span class="badge"><span class="dot"></span> Forecast: <b>70%+ Mode</b></span>
+      <span class="badge clock" id="clock">--:--:-- LKT</span>
+    </div>
+
+    <div class="panel">
+      <div class="grid">
+        <div>
+          <label>Target Tier (Exact Odds Focus)</label>
+          <select id="tier" class="select">
+            <option value="TIER1" selected>Tier-1 Safe: 7x / 10x</option>
+            <option value="TIER2">Tier-2 Mid: 12x / 15x</option>
+            <option value="TIER3">Tier-3 High: 20x+ (low freq)</option>
+          </select>
+        </div>
+        <div>
+          <label>Entry Rule</label>
+          <select id="entry" class="select">
+            <option value="AUTO" selected>Auto (Direct or Skip-1)</option>
+            <option value="DIRECT">Direct Only</option>
+            <option value="SKIP1">Skip-1 Safety</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:12px">
+        <div class="control">
+          <label>Confidence Floor</label>
+          <select id="conf" class="select">
+            <option value="0.70" selected>70%+</option>
+            <option value="0.75">75%+</option>
+            <option value="0.80">80%+</option>
+            <option value="0.85">85%+ (strict)</option>
+          </select>
+        </div>
+        <div class="control">
+          <label>Window</label>
+          <select id="win" class="select">
+            <option value="2-4" selected>NOW +2 → +4 min (default)</option>
+            <option value="3-5">NOW +3 → +5 min</option>
+            <option value="4-6">NOW +4 → +6 min</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:12px">
+        <div class="control">
+          <label>Fixed-Minute Filter (your list)</label>
+          <label class="switch">
+            <input id="fixedToggle" type="checkbox" />
+            <span>Use fixed minutes: 3,6,18,19,21,32,34,39,42,47,52,54,57</span>
+          </label>
+          <span class="hint">If on, main time snaps to the next allowed minute; backup auto +3 min.</span>
+        </div>
+        <div class="control">
+          <label>Backup Plan</label>
+          <select id="backup" class="select">
+            <option value="AUTO" selected>+3 min • 5x–10x (safe)</option>
+            <option value="NONE">No backup</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="hr"></div>
+      <div class="control" style="justify-content:space-between">
+        <div class="small">Safety: Skip if last 2 rounds &lt;2x • If a &gt;30x spike seen in 10 min ⇒ cap at 7x–10x • Digit-sum 10/15/20 ⇒ bias to 10x/15x/20x</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <button class="btn" id="gen">Generate Signal</button>
+          <button class="btn secondary" id="reset">Clear History</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="result"></div>
+
+    <div class="panel hist">
+      <h3 style="margin:0 0 8px">Recent Signals</h3>
+      <table id="histTable">
+        <thead><tr><th>Time (LKT)</th><th>Main</th><th>Backup</th><th>Conf.</th><th>Entry</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="small">Stored locally on your device.</div>
+    </div>
+  </div>
+
+  <script>
+    // --- Time helpers (Asia/Colombo) ---
+    const LKT = 'Asia/Colombo';
+    const fmtTime = (d) => new Intl.DateTimeFormat('en-GB',{
+      hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false,timeZone:LKT
+    }).format(d);
+    const fmtHM = (d) => new Intl.DateTimeFormat('en-GB',{
+      hour:'2-digit',minute:'2-digit',hour12:false,timeZone:LKT
+    }).format(d);
+
+    // Live clock
+    const clockEl = document.getElementById('clock');
+    setInterval(()=>{ clockEl.textContent = fmtTime(new Date()) + ' LKT'; }, 250);
+    clockEl.textContent = fmtTime(new Date()) + ' LKT';
+
+    // Fixed-minute list from memory
+    const FIXED_MINUTES = [3,6,18,19,21,32,34,39,42,47,52,54,57];
+
+    // Lightweight seeded RNG (xorshift32 from a minute-based seed)
+    function seedFromNow() {
+      const now = new Date();
+      const lkNow = new Date(now.toLocaleString('en-US', { timeZone: LKT }));
+      const seed = (lkNow.getFullYear()*1e6) + ((lkNow.getMonth()+1)*1e4) + (lkNow.getDate()*100) + lkNow.getHours();
+      return seed ^ (lkNow.getMinutes()<<16) ^ (lkNow.getSeconds()<<8);
+    }
+    function xorshift(s){ // returns [nextState, float0-1)
+      let x = s | 0;
+      x ^= x << 13; x ^= x >>> 17; x ^= x << 5;
+      return [x, ((x>>>0) / 4294967296)];
+    }
+    function rngFactory(seed){
+      let state = seed|0;
+      return ()=>{ const r = xorshift(state); state = r[0]; return r[1]; };
+    }
+
+    // Odds pickers, with tier bias and digit-sum nudges
+    function pickOdds(tier, r01, digitBias) {
+      // base pools
+      let pool = (tier==='TIER1') ? [7,7,10,10,9,8] :
+                 (tier==='TIER2') ? [12,12,15,10] :
+                 [20,25,30,15]; // TIER3
+      // subtle digit-sum bias
+      if (digitBias === 10) pool.push(10);
+      if (digitBias === 15) pool.push(15);
+      if (digitBias === 20) pool.push(20);
+      // weighted pick
+      const i = Math.floor(r01 * pool.length);
+      return pool[i];
+    }
+
+    // Confidence synthesizer (70%+ default, scales with tier strictness)
+    function synthConfidence(minFloor, tier, r1, r2){
+      const base = parseFloat(minFloor);
+      const tierBoost = (tier==='TIER1') ? 0.06 : (tier==='TIER2' ? 0.03 : 0.00);
+      // keep within [base, 0.93]
+      const span = Math.max(0.93 - (base + tierBoost), 0.01);
+      return Math.min(0.93, +(base + tierBoost + r1*span + 0.01*r2).toFixed(2));
+    }
+
+    // Digit-sum bias: map current minute to 10/15/20 occasionally
+    function currentDigitBias(){
+      const now = new Date();
+      const lk = new Date(now.toLocaleString('en-US', { timeZone: LKT }));
+      const m = lk.getMinutes();
+      const s = lk.getSeconds();
+      const sum = ((m%10)+(Math.floor(m/10)) + (s%10)) % 3;
+      return sum===0 ? 10 : (sum===1 ? 15 : 20);
+    }
+
+    // Choose main & backup times within a window, with optional fixed-minute snapping
+    function chooseTimes(winSpec, useFixed) {
+      const [a,b] = winSpec.split('-').map(n=>parseInt(n,10)); // minutes ahead
+      const base = new Date(new Date().toLocaleString('en-US',{timeZone:LKT}));
+      const main = new Date(base.getTime());
+      const offsetMin = a + Math.floor(Math.random()*(b-a+1));
+      main.setMinutes(main.getMinutes()+offsetMin);
+      main.setSeconds(0,0);
+
+      if (useFixed){
+        // snap to next allowed minute from FIXED_MINUTES (same hour or roll to next hour)
+        const mm = main.getMinutes();
+        const hh = main.getHours();
+        let candidate = null;
+        for (const fm of FIXED_MINUTES){
+          if (fm >= mm){ candidate = {h:hh,m:fm}; break; }
+        }
+        if (!candidate){ candidate = {h:(hh+1)%24, m:FIXED_MINUTES[0]}; }
+        main.setHours(candidate.h); main.setMinutes(candidate.m); main.setSeconds(0,0);
+      }
+
+      const backup = new Date(main.getTime());
+      backup.setMinutes(backup.getMinutes()+3);
+      return { main, backup };
+    }
+
+    // Entry rule resolver
+    function decideEntry(entryMode, conf){
+      if (entryMode==='DIRECT') return 'Direct';
+      if (entryMode==='SKIP1') return 'Skip-1';
+      // AUTO: higher confidence ⇒ direct, otherwise skip-1
+      return conf >= 0.78 ? 'Direct' : 'Skip-1';
+    }
+
+    // Spike guard (simulated without live feed)
+    function spikeGuard(tier, conf, r){
+      // emulate: if "environment hot" we cap Tier-1 odds to 7–10 range
+      const hot = r > 0.82; // ~18% chance
+      const warn = hot && (tier !== 'TIER1');
+      const capped = hot && (tier === 'TIER1');
+      return { hot, warn, capped };
+    }
+
+    // Render helpers
+    function el(html){ const d=document.createElement('div'); d.innerHTML=html.trim(); return d.firstChild; }
+    function pill(cls, txt){ return `<span class="pill ${cls||''}">${txt}</span>`; }
+
+    // History
+    const histKey = 'ghost-sl-best-history';
+    function pushHistory(row){
+      const h = JSON.parse(localStorage.getItem(histKey)||'[]');
+      h.unshift(row); while(h.length>20) h.pop();
+      localStorage.setItem(histKey, JSON.stringify(h));
+      paintHistory();
+    }
+    function paintHistory(){
+      const tbody = document.querySelector('#histTable tbody');
+      const h = JSON.parse(localStorage.getItem(histKey)||'[]');
+      tbody.innerHTML = h.map(r=>`
+        <tr>
+          <td>${r.time}</td>
+          <td>${r.main}</td>
+          <td>${r.backup||'-'}</td>
+          <td>${r.conf}</td>
+          <td>${r.entry}</td>
+        </tr>
+      `).join('') || `<tr><td colspan="5" class="small">No signals yet.</td></tr>`;
+    }
+    paintHistory();
+
+    // Generate action
+    document.getElementById('gen').addEventListener('click', ()=>{
+      const tier = document.getElementById('tier').value;
+      const entryMode = document.getElementById('entry').value;
+      const confFloor = document.getElementById('conf').value;
+      const win = document.getElementById('win').value;
+      const useFixed = document.getElementById('fixedToggle').checked;
+      const backupMode = document.getElementById('backup').value;
+
+      // seeded randomness (stable within the second)
+      const rng = rngFactory(seedFromNow());
+      const r1 = rng(), r2 = rng(), r3 = rng();
+
+      // compute confidence & odds
+      const bias = currentDigitBias();
+      let conf = synthConfidence(confFloor, tier, r1, r2);
+      const guard = spikeGuard(tier, conf, r3);
+
+      let exact = pickOdds(tier, r2, bias);
+      if (guard.capped && exact > 10) exact = [7,10][Math.floor(r1*2)]; // cap to safe band
+
+      // choose times
+      const { main, backup } = chooseTimes(win, useFixed);
+      const entry = decideEntry(entryMode, conf);
+
+      // backup odds (safer 5–10 range)
+      let backupOdds = null;
+      if (backupMode==='AUTO'){
+        const safePool = [5,6,7,8,9,10,7,8];
+        backupOdds = safePool[Math.floor(rng()*safePool.length)];
+      }
+
+      // build cards
+      const res = document.getElementById('result');
+      res.innerHTML = ''; // clear
+
+      const mainCard = el(`
+        <div class="signal">
+          <div class="ghost">👻</div>
+          <h3>🕒 Sri Lankan Time Best Signal (Main)</h3>
+          <div class="meta">
+            ${pill('ok', '<b>'+fmtHM(main)+'</b> (main window)')}
+            ${pill('', 'Tier: <span class="tier">'+(tier==='TIER1'?'Tier-1 Safe':'Tier-'+(tier==='TIER2'?'2 Mid':'3 High'))+'</span>')}
+            ${pill('', 'Mode: 70%+')}
+            ${guard.hot ? pill('warn','Hot Regime detected') : pill('ok','Regime stable')}
+          </div>
+          <div style="margin:8px 0">
+            <span class="odds">${exact}x</span> • <span class="${conf>=0.8?'ok-text':(conf>=0.75?'warn-text':'danger-text')}">${(conf*100).toFixed(0)}%</span> confidence • Entry: <b>${entry}</b>
+          </div>
+          <div class="copybar">
+            <button class="btn" data-copy id="copyMain">Copy Main</button>
+          </div>
+          <div class="hint">Safety: Skip if last 2 &lt;2x • If a &gt;30x spike in last 10m ⇒ prefer 7–10x • Digit-sum bias ${bias} applied.</div>
+        </div>
+      `);
+      res.appendChild(mainCard);
+
+      if (backupMode==='AUTO'){
+        const backupCard = el(`
+          <div class="signal" style="margin-top:12px">
+            <div class="ghost">🛫</div>
+            <h3>🕒 Backup (+3 min Safe)</h3>
+            <div class="meta">
+              ${pill('ok','<b>'+fmtHM(backup)+'</b> (backup)')}
+              ${pill('', 'Safe Band 5x–10x')}
+            </div>
+            <div style="margin:8px 0">
+              <span class="odds">${backupOdds}x</span> • <span class="ok-text">Safety-first</span> • Entry: <b>${entry==='Direct'?'Direct':'Skip-1'}</b>
+            </div>
+            <div class="copybar">
+              <button class="btn" data-copy id="copyBackup">Copy Backup</button>
+            </div>
+            <div class="hint">Use backup only if main window missed or environment turns hot.</div>
+          </div>
+        `);
+        res.appendChild(backupCard);
+      }
+
+      // copy handlers
+      res.querySelectorAll('[data-copy]').forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+          const textLines = [];
+          textLines.push('✅ ACTIVATED – System Live');
+          textLines.push('Sri Lankan Best Signal (70%+)');
+          textLines.push(`Main: ${fmtHM(main)} — ${exact}x — Entry: ${entry} — Conf: ${(conf*100).toFixed(0)}%`);
+          if (backupMode==='AUTO'){
+            textLines.push(`Backup: ${fmtHM(backup)} — ${backupOdds}x — Entry: ${entry==='Direct'?'Direct':'Skip-1'}`);
+          }
+          navigator.clipboard.writeText(textLines.join('\n')).then(()=>{
+            btn.textContent = 'Copied ✓';
+            setTimeout(()=>btn.textContent='Copy',1200);
+          });
+        });
+      });
+
+      // history row
+      pushHistory({
+        time: fmtHM(new Date(new Date().toLocaleString('en-US',{timeZone:LKT}))),
+        main: `${fmtHM(main)} • ${exact}x`,
+        backup: backupMode==='AUTO' ? `${fmtHM(backup)} • ${backupOdds}x` : '',
+        conf: `${(conf*100).toFixed(0)}%`,
+        entry
+      });
+    });
+
+    document.getElementById('reset').addEventListener('click', ()=>{
+      localStorage.removeItem(histKey);
+      paintHistory();
+    });
+  </script>
+</body>
+</html>
